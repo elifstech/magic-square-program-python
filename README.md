@@ -3,10 +3,10 @@
 
 ## Türkçe README
 
-### 📋 Proje Hakkında
+### Proje Hakkında
 Bu Python programı, kullanıcıdan alınan bir tek sayı boyutunda **"Sihirli Kare" (Magic Square)** oluşturur. Sihirli kare, her satır, her sütun ve her iki ana köşegenin toplamının eşit olduğu özel bir kare matristir.
 
-### 🎯 Özellikler
+### Özellikler
 - Kullanıcıdan tek sayı girişi alır
 - La Loubère (köşegen) algoritmasını uygular
 - Düzgün formatlanmış matris çıktısı üretir
@@ -18,10 +18,10 @@ Bu Python programı, kullanıcıdan alınan bir tek sayı boyutunda **"Sihirli K
 Python 3.x
 
 #### Çalıştırma
-python sihirli_kare.py
+python magic_square.py
 
 
-#### Örnek Çıktı
+#### Örnek Çıktı 
 
 Lutfen tek sayi giriniz: 3
   8  1  6
